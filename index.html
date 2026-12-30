@@ -407,6 +407,14 @@
       background: rgba(30, 25, 25, 0.35);
       backdrop-filter: blur(4px);
     }
+    .site-footer {
+      padding: 12px 20px 20px;
+      color: var(--bloom-text-muted);
+      font-size: 12px;
+      text-align: center;
+    }
+    .site-footer a { color: var(--bloom-text-secondary); text-decoration: underline; text-underline-offset: 3px; }
+    .site-footer a:hover { color: var(--bloom-accent); }
   </style>
 </head>
 <body>
@@ -521,6 +529,10 @@
       </section>
     </aside>
   </main>
+
+  <footer class="site-footer">
+    <a href="https://webkubor.online/feedback?project=jianpu-editor">反馈</a>
+  </footer>
 
   <dialog id="help-dialog" style="border:1px solid #ccc; border-radius:8px; padding:20px; max-width:540px; box-shadow:0 10px 25px rgba(0,0,0,0.2);">
     <h2 style="margin-top:0; display:flex; justify-content:space-between; align-items:center;">
