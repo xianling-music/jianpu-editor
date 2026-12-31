@@ -8,6 +8,7 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
+    "deploy": "npm run build && cf deploy dist",
     "test": "node --experimental-strip-types --test src/core/*.test.ts"
   },
   "devDependencies": {

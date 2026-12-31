@@ -5,5 +5,6 @@ dist/
 # Claude Code 本地目录（worktree 与本地设置），不入库
 .claude/
 
-# Wrangler 本机缓存与账号信息，不入库
+# Wrangler / cf 本机缓存与账号信息，不入库
 .wrangler/
+.cloudflare/
